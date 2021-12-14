@@ -12,4 +12,4 @@ Lister
 Andet dokument
 [[Home]]
 
-![billede](29053137667_8932361f1c_o.jpg)
+![Raket](https://github.com/TEC-joel/Studieteknik/blob/main/29053137667_8932361f1c_o.jpg)
