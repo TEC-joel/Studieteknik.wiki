@@ -7,3 +7,5 @@ Wiki'en kan bruges til hurtige noter Se [[Arbejde med Wiki]]
 Projects siden kan anvendes til at få struktur på arbejdsopgaver med status m.m. - se [[ToDo lister]]
 
 Mark Down formatering [[Mark Down]]
+
+Link til siden [[Eksempel]]
