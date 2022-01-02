@@ -1,4 +1,4 @@
-Velkommen til Studieteknik på H3 wiki!
+Velkommen til Studieteknik på H1 og H3 wiki side!
 
 Her er der lidt information om netop Wiki og Projekter (ToDo lister) 
 
