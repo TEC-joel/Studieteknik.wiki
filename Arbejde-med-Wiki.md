@@ -14,4 +14,4 @@ Husk mellemrum mellem \# tegn og ord.
 
 \\ er escape tegn
 
-\[[ ]] link til andet dokument
+\[[]] link til andet dokument
